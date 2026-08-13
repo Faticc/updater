@@ -12,6 +12,7 @@ license = { text = "MIT" }
 dependencies = [
     "grpcio>=1.60.0",
     "protobuf>=5.0.0",
+    "tqdm>=4.60.0",
     "mcproto @ git+https://github.com/Faticc/mcproto.git"
 ]
 
